@@ -1,5 +1,3 @@
-# Project Timeline
-
 ## V1
 
 - Home Page
